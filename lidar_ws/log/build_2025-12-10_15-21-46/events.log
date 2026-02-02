@@ -1,0 +1,550 @@
+[0.000000] (-) TimerEvent: {}
+[0.000647] (rf2o_laser_odometry) JobQueued: {'identifier': 'rf2o_laser_odometry', 'dependencies': OrderedDict()}
+[0.000678] (ydlidar_ros2_driver) JobQueued: {'identifier': 'ydlidar_ros2_driver', 'dependencies': OrderedDict()}
+[0.000695] (ydlidar_sdk) JobQueued: {'identifier': 'ydlidar_sdk', 'dependencies': OrderedDict()}
+[0.000711] (rf2o_laser_odometry) JobStarted: {'identifier': 'rf2o_laser_odometry'}
+[0.006635] (ydlidar_ros2_driver) JobStarted: {'identifier': 'ydlidar_ros2_driver'}
+[0.018478] (ydlidar_sdk) JobStarted: {'identifier': 'ydlidar_sdk'}
+[0.023569] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'cmake'}
+[0.023973] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '/home/ashutosh/lidar_ws/src/rf2o_laser_odometry', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ashutosh/lidar_ws/install/rf2o_laser_odometry'], 'cwd': '/home/ashutosh/lidar_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PYTHONWARNINGS', 'ignore:::setuptools.installer,ignore:::setuptools.command.install,ignore:::setuptools.command.easy_install'), ('CCACHE_TEMPDIR', '/tmp/ccache'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ashutosh'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/ashutosh/.mujoco/mujoco210/bin'), ('HOME', '/home/ashutosh'), ('OLDPWD', '/home/ashutosh/lidar_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('SYSTEMD_EXEC_PID', '5404'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ashutosh/task_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ashutosh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ashutosh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ashutosh/.local/bin:/home/ashutosh/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ashu-ka-pc:@/tmp/.ICE-unix/2623,unix/ashu-ka-pc:/tmp/.ICE-unix/2623'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6ee0b1d8_6b28_4026_9246_d1fba9b5f223'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MUJOCO_PY_MUJOCO_PATH', '/home/ashutosh/.mujoco/mujoco210'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.OPMCH3'), ('LS_COLORS', ''), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_EXPORT_COMPILE_COMMANDS', 'ON'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ashutosh/lidar_ws/build/rf2o_laser_odometry'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ashutosh/task_ws/install/hii/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble')]), 'shell': False}
+[0.026384] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'cmake'}
+[0.027073] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '/home/ashutosh/lidar_ws/src/ydlidar_ros2_driver', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ashutosh/lidar_ws/install/ydlidar_ros2_driver'], 'cwd': '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PYTHONWARNINGS', 'ignore:::setuptools.installer,ignore:::setuptools.command.install,ignore:::setuptools.command.easy_install'), ('CCACHE_TEMPDIR', '/tmp/ccache'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ashutosh'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/ashutosh/.mujoco/mujoco210/bin'), ('HOME', '/home/ashutosh'), ('OLDPWD', '/home/ashutosh/lidar_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('SYSTEMD_EXEC_PID', '5404'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ashutosh/task_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ashutosh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ashutosh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ashutosh/.local/bin:/home/ashutosh/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ashu-ka-pc:@/tmp/.ICE-unix/2623,unix/ashu-ka-pc:/tmp/.ICE-unix/2623'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6ee0b1d8_6b28_4026_9246_d1fba9b5f223'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MUJOCO_PY_MUJOCO_PATH', '/home/ashutosh/.mujoco/mujoco210'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.OPMCH3'), ('LS_COLORS', ''), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_EXPORT_COMPILE_COMMANDS', 'ON'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ashutosh/task_ws/install/hii/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble')]), 'shell': False}
+[0.031265] (ydlidar_sdk) JobProgress: {'identifier': 'ydlidar_sdk', 'progress': 'cmake'}
+[0.031836] (ydlidar_sdk) JobProgress: {'identifier': 'ydlidar_sdk', 'progress': 'build'}
+[0.032719] (ydlidar_sdk) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ashutosh/lidar_ws/build/ydlidar_sdk', '--', '-j16', '-l16'], 'cwd': '/home/ashutosh/lidar_ws/build/ydlidar_sdk', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PYTHONWARNINGS', 'ignore:::setuptools.installer,ignore:::setuptools.command.install,ignore:::setuptools.command.easy_install'), ('CCACHE_TEMPDIR', '/tmp/ccache'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ashutosh'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/ashutosh/.mujoco/mujoco210/bin'), ('HOME', '/home/ashutosh'), ('OLDPWD', '/home/ashutosh/lidar_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('SYSTEMD_EXEC_PID', '5404'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ashutosh/task_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ashutosh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ashutosh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ashutosh/.local/bin:/home/ashutosh/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ashu-ka-pc:@/tmp/.ICE-unix/2623,unix/ashu-ka-pc:/tmp/.ICE-unix/2623'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6ee0b1d8_6b28_4026_9246_d1fba9b5f223'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MUJOCO_PY_MUJOCO_PATH', '/home/ashutosh/.mujoco/mujoco210'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.OPMCH3'), ('LS_COLORS', ''), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_EXPORT_COMPILE_COMMANDS', 'ON'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ashutosh/lidar_ws/build/ydlidar_sdk'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ashutosh/task_ws/install/hii/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[0.039747] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.097470] (ydlidar_sdk) StdoutLine: {'line': b'[ 38%] Built target ydlidar_sdk\n'}
+[0.099786] (-) TimerEvent: {}
+[0.147014] (ydlidar_sdk) StdoutLine: {'line': b'[ 49%] Built target gs_ota\n'}
+[0.147483] (ydlidar_sdk) StdoutLine: {'line': b'[ 49%] Built target gs_restart\n'}
+[0.147560] (ydlidar_sdk) StdoutLine: {'line': b'[ 52%] Built target gs_test\n'}
+[0.147617] (ydlidar_sdk) StdoutLine: {'line': b'[ 63%] Built target gs_test2\n'}
+[0.147672] (ydlidar_sdk) StdoutLine: {'line': b'[ 49%] Built target scl_test\n'}
+[0.147774] (ydlidar_sdk) StdoutLine: {'line': b'[ 63%] Built target sdm18_test\n'}
+[0.147855] (ydlidar_sdk) StdoutLine: {'line': b'[ 63%] Built target tea_test\n'}
+[0.147944] (ydlidar_sdk) StdoutLine: {'line': b'[ 67%] Built target sdm_test\n'}
+[0.148445] (ydlidar_sdk) StdoutLine: {'line': b'[ 72%] Built target et_test\n'}
+[0.148516] (ydlidar_sdk) StdoutLine: {'line': b'[ 78%] Built target tmini-sh_test\n'}
+[0.148576] (ydlidar_sdk) StdoutLine: {'line': b'[ 78%] Built target tmini_test\n'}
+[0.150542] (ydlidar_sdk) StdoutLine: {'line': b'[ 81%] Built target tia_test\n'}
+[0.153653] (ydlidar_sdk) StdoutLine: {'line': b'[ 89%] Built target tri_and_gs_test\n'}
+[0.153890] (ydlidar_sdk) StdoutLine: {'line': b'[ 89%] Built target tof_test\n'}
+[0.155579] (ydlidar_sdk) StdoutLine: {'line': b'[ 92%] Built target tri_test\n'}
+[0.155825] (ydlidar_sdk) StdoutLine: {'line': b'[ 96%] Built target tri_restart\n'}
+[0.157221] (rf2o_laser_odometry) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.168612] (ydlidar_sdk) StdoutLine: {'line': b'[100%] Built target lidar_c_api_test\n'}
+[0.182102] (ydlidar_sdk) CommandEnded: {'returncode': 0}
+[0.183131] (ydlidar_sdk) JobProgress: {'identifier': 'ydlidar_sdk', 'progress': 'install'}
+[0.191346] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.192260] (ydlidar_sdk) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ashutosh/lidar_ws/build/ydlidar_sdk'], 'cwd': '/home/ashutosh/lidar_ws/build/ydlidar_sdk', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PYTHONWARNINGS', 'ignore:::setuptools.installer,ignore:::setuptools.command.install,ignore:::setuptools.command.easy_install'), ('CCACHE_TEMPDIR', '/tmp/ccache'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ashutosh'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/ashutosh/.mujoco/mujoco210/bin'), ('HOME', '/home/ashutosh'), ('OLDPWD', '/home/ashutosh/lidar_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('SYSTEMD_EXEC_PID', '5404'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ashutosh/task_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ashutosh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ashutosh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ashutosh/.local/bin:/home/ashutosh/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ashu-ka-pc:@/tmp/.ICE-unix/2623,unix/ashu-ka-pc:/tmp/.ICE-unix/2623'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6ee0b1d8_6b28_4026_9246_d1fba9b5f223'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MUJOCO_PY_MUJOCO_PATH', '/home/ashutosh/.mujoco/mujoco210'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.OPMCH3'), ('LS_COLORS', ''), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_EXPORT_COMPILE_COMMANDS', 'ON'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ashutosh/lidar_ws/build/ydlidar_sdk'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ashutosh/task_ws/install/hii/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[0.197367] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.199882] (-) TimerEvent: {}
+[0.200793] (ydlidar_sdk) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.200953] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/base/datatype.h\n'}
+[0.201027] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/base/locker.h\n'}
+[0.201102] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/base/thread.h\n'}
+[0.201185] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/base/timer.h\n'}
+[0.201248] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/base/typedef.h\n'}
+[0.201307] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/base/utils.h\n'}
+[0.201363] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/base/v8stdint.h\n'}
+[0.201470] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/base/ydlidar.h\n'}
+[0.201524] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/common/ChannelDevice.h\n'}
+[0.201611] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/common/DriverInterface.h\n'}
+[0.201693] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/common/ydlidar_datatype.h\n'}
+[0.201764] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/common/ydlidar_def.h\n'}
+[0.201816] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/common/ydlidar_help.h\n'}
+[0.201866] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/common/ydlidar_protocol.h\n'}
+[0.201927] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/json/cJSON.h\n'}
+[0.202000] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/math/angles.h\n'}
+[0.202051] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/network/ActiveSocket.h\n'}
+[0.202099] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/network/PassiveSocket.h\n'}
+[0.202151] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/network/SimpleSocket.h\n'}
+[0.202202] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/network/StatTimer.h\n'}
+[0.202255] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/serial/common.h\n'}
+[0.202371] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/serial/serial.h\n'}
+[0.202441] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/serial/impl/unix/lock.h\n'}
+[0.202493] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/serial/impl/unix/unix.h\n'}
+[0.202544] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/core/serial/impl/unix/unix_serial.h\n'}
+[0.202595] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/CYdLidar.h\n'}
+[0.202645] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/DTSLidarDriver.h\n'}
+[0.202697] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/ETLidarDriver.h\n'}
+[0.202784] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/GSLidarDriver.h\n'}
+[0.202874] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/SDMLidarDriver.h\n'}
+[0.202947] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/TiaLidarDriver.h\n'}
+[0.203013] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/YDlidarDriver.h\n'}
+[0.203064] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/ydlidar_sdk.h\n'}
+[0.203123] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/filters/FilterInterface.h\n'}
+[0.203174] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/filters/NoiseFilter.h\n'}
+[0.203224] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/src/filters/StrongLightFilter.h\n'}
+[0.203334] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/include/ydlidar_config.h\n'}
+[0.203387] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/lib/libydlidar_sdk.a\n'}
+[0.203437] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/lib/pkgconfig/YDLIDAR_SDK.pc\n'}
+[0.203553] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/lib/cmake/ydlidar_sdk/ydlidar_sdkConfig.cmake\n'}
+[0.203607] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/lib/cmake/ydlidar_sdk/ydlidar_sdkTargets.cmake\n'}
+[0.203657] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/lib/cmake/ydlidar_sdk/ydlidar_sdkConfigVersion.cmake\n'}
+[0.203708] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/FindYDLIDAR_SDK.cmake\n'}
+[0.203800] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK\n'}
+[0.203871] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/PkgConfig.pc.in\n'}
+[0.203963] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/FindPackage.cmake.in\n'}
+[0.204029] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/script_show_final_summary.cmake\n'}
+[0.204081] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/PackageConfig.cmake.in\n'}
+[0.204132] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/install_package.cmake\n'}
+[0.204189] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/cmake_uninstall.cmake.in\n'}
+[0.204240] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/common\n'}
+[0.204289] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/common/ydlidar_base.cmake\n'}
+[0.204340] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/common/ydlidar_parse.cmake\n'}
+[0.204445] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/PackageConfigVersion.cmake.in\n'}
+[0.204496] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/LICENSE.txt\n'}
+[0.204550] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/README.md\n'}
+[0.204600] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc\n'}
+[0.204651] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/YDLidar-SDK-Communication-Protocol.html\n'}
+[0.204767] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/quickstart\n'}
+[0.204816] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/quickstart/ydlidar_sdk_software_installation_guide.md\n'}
+[0.204865] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/quickstart/README.md\n'}
+[0.204922] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/Diagram.md\n'}
+[0.204978] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/YDLIDAR_SDK_API_for_Developers.md\n'}
+[0.205027] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs\n'}
+[0.205073] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/Software_FAQs_cn.md\n'}
+[0.205119] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/General_FAQs.md\n'}
+[0.205166] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/Hardware_FAQs_cn.md\n'}
+[0.205211] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/Hardware_FAQs.md\n'}
+[0.205269] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/Software_FAQs.md\n'}
+[0.205318] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/General_FAQs_cn.md\n'}
+[0.205365] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/README.md\n'}
+[0.205412] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/Dataset.md\n'}
+[0.205458] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images\n'}
+[0.205507] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/communication_mechanism.png\n'}
+[0.205555] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/EAI.png\n'}
+[0.205603] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/YDLidar.png\n'}
+[0.205651] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/system_workflow.png\n'}
+[0.205697] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/frame.png\n'}
+[0.205743] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/YDLidar.jpg\n'}
+[0.205789] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/angle_q2.png\n'}
+[0.205845] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/sdk_init.png\n'}
+[0.205892] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/FlowChart.png\n'}
+[0.205960] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/sequence.png\n'}
+[0.206012] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/sdk_scanning.png\n'}
+[0.206085] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/sdk_architecture.png\n'}
+[0.206158] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/frame_intensity.png\n'}
+[0.206205] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/Tutorials.md\n'}
+[0.206250] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/YDLidar-SDK-Communication-Protocol.md\n'}
+[0.206320] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials\n'}
+[0.206368] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials/writing_lidar_tutorial_python.md\n'}
+[0.206414] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials/writing_lidar_tutorial_c++.md\n'}
+[0.206464] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials/writing_lidar_tutorial_c.md\n'}
+[0.206514] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials/examine_the_simple_lidar_tutorial.md\n'}
+[0.206568] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials/writing_lidar_network_adapter_tutorial_c++.md\n'}
+[0.206621] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto\n'}
+[0.206671] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_create_a_udev_rules.md\n'}
+[0.206721] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_solve_slow_pull_from_cn.md\n'}
+[0.206770] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_build_and_install.md\n'}
+[0.206820] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images\n'}
+[0.206906] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/ydlidar_lidar_monitor.png\n'}
+[0.206973] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/csharp_running.png\n'}
+[0.207020] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/vscode\n'}
+[0.207073] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/vscode/run_tasks.jpg\n'}
+[0.207147] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/vscode/tasks.png\n'}
+[0.207203] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/csharp_build.png\n'}
+[0.207255] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/ttyUSB1.png\n'}
+[0.207306] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/csharp_library.png\n'}
+[0.207355] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/ttyUSB0.png\n'}
+[0.207424] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/sdk_init.png\n'}
+[0.207471] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/csharp_exception.png\n'}
+[0.207550] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/cpack.png\n'}
+[0.207602] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/sequence.png\n'}
+[0.207653] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/sdk_scanning.png\n'}
+[0.207723] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/csharp_project.png\n'}
+[0.207771] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_create_a_pull.md\n'}
+[0.207840] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_build_and_debug_using_vscode.md\n'}
+[0.207888] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_create_a_csharp_project.md\n'}
+[0.207977] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/README.md\n'}
+[0.208030] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_gerenrate_vs_project_by_cmake.md\n'}
+[0.208078] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/YDLidar-SDK-Communication-Protocol.pdf\n'}
+[0.208149] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/YDLidar_SDK_Communication_Protocol.pdf\n'}
+[0.208197] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/README.md\n'}
+[0.208246] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/SDK.pdf\n'}
+[0.208297] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/startup/initenv.sh\n'}
+[0.208347] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/et_test\n'}
+[0.208398] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/gs_ota\n'}
+[0.208447] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/gs_restart\n'}
+[0.208497] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/gs_test\n'}
+[0.208567] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/gs_test2\n'}
+[0.208616] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/scl_test\n'}
+[0.208663] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/sdm18_test\n'}
+[0.208709] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/sdm_test\n'}
+[0.208755] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/tea_test\n'}
+[0.208800] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/tia_test\n'}
+[0.208845] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/tmini-sh_test\n'}
+[0.208891] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/tmini_test\n'}
+[0.208957] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/tof_test\n'}
+[0.209006] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/tri_and_gs_test\n'}
+[0.209062] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/tri_restart\n'}
+[0.209109] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/tri_test\n'}
+[0.209155] (ydlidar_sdk) StdoutLine: {'line': b'-- Up-to-date: /home/ashutosh/lidar_ws/install/ydlidar_sdk/bin/lidar_c_api_test\n'}
+[0.210761] (ydlidar_sdk) CommandEnded: {'returncode': 0}
+[0.222653] (ydlidar_sdk) JobEnded: {'identifier': 'ydlidar_sdk', 'rc': 0}
+[0.225240] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.227453] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.233739] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.242537] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.245687] (rf2o_laser_odometry) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.252892] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.253627] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.279800] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.280950] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.296025] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.299998] (-) TimerEvent: {}
+[0.325951] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.332346] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.332735] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.333222] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.335926] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.340465] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.364182] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[0.379686] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[0.390647] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.400115] (-) TimerEvent: {}
+[0.415130] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.421646] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.422016] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.422160] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.426587] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.471953] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[0.476347] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.476617] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/ashutosh/lidar_ws/src/ydlidar_ros2_driver/src\n'}
+[0.476736] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.480943] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[0.481151] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[0.481810] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.483036] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.483764] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.487933] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.488020] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.488737] (ydlidar_ros2_driver) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.489653] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.500261] (-) TimerEvent: {}
+[0.503275] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[0.510152] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Build files have been written to: /home/ashutosh/lidar_ws/build/ydlidar_ros2_driver\n'}
+[0.518574] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[0.519018] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'build'}
+[0.519198] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver', '--', '-j16', '-l16'], 'cwd': '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PYTHONWARNINGS', 'ignore:::setuptools.installer,ignore:::setuptools.command.install,ignore:::setuptools.command.easy_install'), ('CCACHE_TEMPDIR', '/tmp/ccache'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ashutosh'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/ashutosh/.mujoco/mujoco210/bin'), ('HOME', '/home/ashutosh'), ('OLDPWD', '/home/ashutosh/lidar_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('SYSTEMD_EXEC_PID', '5404'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ashutosh/task_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ashutosh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ashutosh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ashutosh/.local/bin:/home/ashutosh/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ashu-ka-pc:@/tmp/.ICE-unix/2623,unix/ashu-ka-pc:/tmp/.ICE-unix/2623'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6ee0b1d8_6b28_4026_9246_d1fba9b5f223'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MUJOCO_PY_MUJOCO_PATH', '/home/ashutosh/.mujoco/mujoco210'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.OPMCH3'), ('LS_COLORS', ''), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_EXPORT_COMPILE_COMMANDS', 'ON'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ashutosh/task_ws/install/hii/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble')]), 'shell': False}
+[0.562984] (ydlidar_ros2_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ydlidar_ros2_driver_client\x1b[0m\n'}
+[0.563134] (ydlidar_ros2_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ydlidar_ros2_driver_node\x1b[0m\n'}
+[0.578723] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.579931] (ydlidar_ros2_driver) StdoutLine: {'line': b'[ 50%] Built target ydlidar_ros2_driver_client\n'}
+[0.580163] (ydlidar_ros2_driver) StdoutLine: {'line': b'[100%] Built target ydlidar_ros2_driver_node\n'}
+[0.591992] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[0.592645] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'install'}
+[0.592810] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver'], 'cwd': '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PYTHONWARNINGS', 'ignore:::setuptools.installer,ignore:::setuptools.command.install,ignore:::setuptools.command.easy_install'), ('CCACHE_TEMPDIR', '/tmp/ccache'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ashutosh'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/ashutosh/.mujoco/mujoco210/bin'), ('HOME', '/home/ashutosh'), ('OLDPWD', '/home/ashutosh/lidar_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('SYSTEMD_EXEC_PID', '5404'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ashutosh/task_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ashutosh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ashutosh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ashutosh/.local/bin:/home/ashutosh/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ashu-ka-pc:@/tmp/.ICE-unix/2623,unix/ashu-ka-pc:/tmp/.ICE-unix/2623'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6ee0b1d8_6b28_4026_9246_d1fba9b5f223'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MUJOCO_PY_MUJOCO_PATH', '/home/ashutosh/.mujoco/mujoco210'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.OPMCH3'), ('LS_COLORS', ''), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_EXPORT_COMPILE_COMMANDS', 'ON'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ashutosh/task_ws/install/hii/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble')]), 'shell': False}
+[0.600370] (-) TimerEvent: {}
+[0.600654] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.600893] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.601056] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node\n'}
+[0.601216] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client\n'}
+[0.601462] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/.vscode/c_cpp_properties.json\n'}
+[0.601617] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/.vscode/settings.json\n'}
+[0.601758] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/slam_with_lidar.launch.py\n'}
+[0.601892] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py\n'}
+[0.602027] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py\n'}
+[0.602165] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py\n'}
+[0.602298] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G1.yaml\n'}
+[0.602377] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G2.yaml\n'}
+[0.602428] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G6.yaml\n'}
+[0.602497] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS2.yaml\n'}
+[0.602568] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TEA.yaml\n'}
+[0.602640] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TG.yaml\n'}
+[0.602720] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TminiPro.yaml\n'}
+[0.602790] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X2.yaml\n'}
+[0.602865] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4-Pro.yaml\n'}
+[0.602986] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4.yaml\n'}
+[0.603108] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml\n'}
+[0.603275] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh\n'}
+[0.603424] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz\n'}
+[0.603575] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver\n'}
+[0.603698] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver\n'}
+[0.603851] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh\n'}
+[0.603968] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv\n'}
+[0.604095] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh\n'}
+[0.604237] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv\n'}
+[0.604362] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash\n'}
+[0.604482] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh\n'}
+[0.604601] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh\n'}
+[0.604698] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv\n'}
+[0.604778] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv\n'}
+[0.614125] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver\n'}
+[0.614380] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake\n'}
+[0.614535] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake\n'}
+[0.614642] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml\n'}
+[0.616549] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[0.627079] (ydlidar_ros2_driver) JobEnded: {'identifier': 'ydlidar_ros2_driver', 'rc': 0}
+[0.636932] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.675878] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.700538] (-) TimerEvent: {}
+[0.725422] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.732208] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.741653] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.754146] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.771077] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.800676] (-) TimerEvent: {}
+[0.816625] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.819510] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.839897] (rf2o_laser_odometry) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.850836] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.901268] (-) TimerEvent: {}
+[0.932295] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.932518] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.001392] (-) TimerEvent: {}
+[1.005109] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.005889] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.054694] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.068139] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.16 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[1.093438] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.094961] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[1.095050] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.101490] (-) TimerEvent: {}
+[1.201881] (-) TimerEvent: {}
+[1.235933] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.252345] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[1.284856] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  \n'}
+[1.301994] (-) TimerEvent: {}
+[1.369588] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.384948] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Generating done\n'}
+[1.389778] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Build files have been written to: /home/ashutosh/lidar_ws/build/rf2o_laser_odometry\n'}
+[1.400741] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[1.401128] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'build'}
+[1.401157] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ashutosh/lidar_ws/build/rf2o_laser_odometry', '--', '-j16', '-l16'], 'cwd': '/home/ashutosh/lidar_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PYTHONWARNINGS', 'ignore:::setuptools.installer,ignore:::setuptools.command.install,ignore:::setuptools.command.easy_install'), ('CCACHE_TEMPDIR', '/tmp/ccache'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ashutosh'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/ashutosh/.mujoco/mujoco210/bin'), ('HOME', '/home/ashutosh'), ('OLDPWD', '/home/ashutosh/lidar_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('SYSTEMD_EXEC_PID', '5404'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ashutosh/task_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ashutosh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ashutosh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ashutosh/.local/bin:/home/ashutosh/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ashu-ka-pc:@/tmp/.ICE-unix/2623,unix/ashu-ka-pc:/tmp/.ICE-unix/2623'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6ee0b1d8_6b28_4026_9246_d1fba9b5f223'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MUJOCO_PY_MUJOCO_PATH', '/home/ashutosh/.mujoco/mujoco210'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.OPMCH3'), ('LS_COLORS', ''), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_EXPORT_COMPILE_COMMANDS', 'ON'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ashutosh/lidar_ws/build/rf2o_laser_odometry'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ashutosh/task_ws/install/hii/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble')]), 'shell': False}
+[1.402051] (-) TimerEvent: {}
+[1.454861] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o\x1b[0m\n'}
+[1.455147] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2D.cpp.o\x1b[0m\n'}
+[1.455486] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o\x1b[0m\n'}
+[1.502199] (-) TimerEvent: {}
+[1.602610] (-) TimerEvent: {}
+[1.702978] (-) TimerEvent: {}
+[1.803309] (-) TimerEvent: {}
+[1.903631] (-) TimerEvent: {}
+[2.003998] (-) TimerEvent: {}
+[2.104347] (-) TimerEvent: {}
+[2.204709] (-) TimerEvent: {}
+[2.305083] (-) TimerEvent: {}
+[2.405384] (-) TimerEvent: {}
+[2.505675] (-) TimerEvent: {}
+[2.605969] (-) TimerEvent: {}
+[2.706272] (-) TimerEvent: {}
+[2.806629] (-) TimerEvent: {}
+[2.907008] (-) TimerEvent: {}
+[3.007396] (-) TimerEvent: {}
+[3.107803] (-) TimerEvent: {}
+[3.208234] (-) TimerEvent: {}
+[3.308651] (-) TimerEvent: {}
+[3.409057] (-) TimerEvent: {}
+[3.509423] (-) TimerEvent: {}
+[3.609828] (-) TimerEvent: {}
+[3.710256] (-) TimerEvent: {}
+[3.810635] (-) TimerEvent: {}
+[3.911024] (-) TimerEvent: {}
+[4.011392] (-) TimerEvent: {}
+[4.111770] (-) TimerEvent: {}
+[4.212221] (-) TimerEvent: {}
+[4.312618] (-) TimerEvent: {}
+[4.413017] (-) TimerEvent: {}
+[4.513376] (-) TimerEvent: {}
+[4.613721] (-) TimerEvent: {}
+[4.714138] (-) TimerEvent: {}
+[4.814535] (-) TimerEvent: {}
+[4.914940] (-) TimerEvent: {}
+[5.015310] (-) TimerEvent: {}
+[5.115710] (-) TimerEvent: {}
+[5.216095] (-) TimerEvent: {}
+[5.316461] (-) TimerEvent: {}
+[5.416851] (-) TimerEvent: {}
+[5.517258] (-) TimerEvent: {}
+[5.617642] (-) TimerEvent: {}
+[5.718038] (-) TimerEvent: {}
+[5.818392] (-) TimerEvent: {}
+[5.918696] (-) TimerEvent: {}
+[6.019029] (-) TimerEvent: {}
+[6.119433] (-) TimerEvent: {}
+[6.219824] (-) TimerEvent: {}
+[6.320229] (-) TimerEvent: {}
+[6.420626] (-) TimerEvent: {}
+[6.521019] (-) TimerEvent: {}
+[6.621407] (-) TimerEvent: {}
+[6.721796] (-) TimerEvent: {}
+[6.822218] (-) TimerEvent: {}
+[6.922616] (-) TimerEvent: {}
+[7.023023] (-) TimerEvent: {}
+[7.123430] (-) TimerEvent: {}
+[7.223782] (-) TimerEvent: {}
+[7.324108] (-) TimerEvent: {}
+[7.424436] (-) TimerEvent: {}
+[7.524840] (-) TimerEvent: {}
+[7.625214] (-) TimerEvent: {}
+[7.725519] (-) TimerEvent: {}
+[7.825841] (-) TimerEvent: {}
+[7.926270] (-) TimerEvent: {}
+[8.026682] (-) TimerEvent: {}
+[8.127107] (-) TimerEvent: {}
+[8.227511] (-) TimerEvent: {}
+[8.327950] (-) TimerEvent: {}
+[8.428296] (-) TimerEvent: {}
+[8.528582] (-) TimerEvent: {}
+[8.628958] (-) TimerEvent: {}
+[8.729357] (-) TimerEvent: {}
+[8.829751] (-) TimerEvent: {}
+[8.930166] (-) TimerEvent: {}
+[9.030566] (-) TimerEvent: {}
+[9.130994] (-) TimerEvent: {}
+[9.231391] (-) TimerEvent: {}
+[9.331785] (-) TimerEvent: {}
+[9.432156] (-) TimerEvent: {}
+[9.532468] (-) TimerEvent: {}
+[9.632860] (-) TimerEvent: {}
+[9.733263] (-) TimerEvent: {}
+[9.833656] (-) TimerEvent: {}
+[9.934033] (-) TimerEvent: {}
+[10.034379] (-) TimerEvent: {}
+[10.134770] (-) TimerEvent: {}
+[10.235178] (-) TimerEvent: {}
+[10.335537] (-) TimerEvent: {}
+[10.435941] (-) TimerEvent: {}
+[10.536339] (-) TimerEvent: {}
+[10.636674] (-) TimerEvent: {}
+[10.736978] (-) TimerEvent: {}
+[10.837289] (-) TimerEvent: {}
+[10.937610] (-) TimerEvent: {}
+[11.037993] (-) TimerEvent: {}
+[11.138374] (-) TimerEvent: {}
+[11.238779] (-) TimerEvent: {}
+[11.339190] (-) TimerEvent: {}
+[11.439594] (-) TimerEvent: {}
+[11.540015] (-) TimerEvent: {}
+[11.640377] (-) TimerEvent: {}
+[11.740774] (-) TimerEvent: {}
+[11.841192] (-) TimerEvent: {}
+[11.941574] (-) TimerEvent: {}
+[12.041998] (-) TimerEvent: {}
+[12.142389] (-) TimerEvent: {}
+[12.242783] (-) TimerEvent: {}
+[12.343196] (-) TimerEvent: {}
+[12.443580] (-) TimerEvent: {}
+[12.544028] (-) TimerEvent: {}
+[12.644451] (-) TimerEvent: {}
+[12.744828] (-) TimerEvent: {}
+[12.845205] (-) TimerEvent: {}
+[12.945537] (-) TimerEvent: {}
+[13.045856] (-) TimerEvent: {}
+[13.146264] (-) TimerEvent: {}
+[13.246623] (-) TimerEvent: {}
+[13.346996] (-) TimerEvent: {}
+[13.447384] (-) TimerEvent: {}
+[13.547743] (-) TimerEvent: {}
+[13.647997] (-) TimerEvent: {}
+[13.748324] (-) TimerEvent: {}
+[13.848625] (-) TimerEvent: {}
+[13.949018] (-) TimerEvent: {}
+[14.049576] (-) TimerEvent: {}
+[14.149985] (-) TimerEvent: {}
+[14.250326] (-) TimerEvent: {}
+[14.350664] (-) TimerEvent: {}
+[14.451036] (-) TimerEvent: {}
+[14.551449] (-) TimerEvent: {}
+[14.652043] (-) TimerEvent: {}
+[14.752736] (-) TimerEvent: {}
+[14.853124] (-) TimerEvent: {}
+[14.953498] (-) TimerEvent: {}
+[15.053892] (-) TimerEvent: {}
+[15.154554] (-) TimerEvent: {}
+[15.254985] (-) TimerEvent: {}
+[15.355371] (-) TimerEvent: {}
+[15.455713] (-) TimerEvent: {}
+[15.556070] (-) TimerEvent: {}
+[15.656392] (-) TimerEvent: {}
+[15.756675] (-) TimerEvent: {}
+[15.857008] (-) TimerEvent: {}
+[15.957335] (-) TimerEvent: {}
+[16.057617] (-) TimerEvent: {}
+[16.157927] (-) TimerEvent: {}
+[16.258245] (-) TimerEvent: {}
+[16.358847] (-) TimerEvent: {}
+[16.459248] (-) TimerEvent: {}
+[16.559603] (-) TimerEvent: {}
+[16.659967] (-) TimerEvent: {}
+[16.760326] (-) TimerEvent: {}
+[16.860876] (-) TimerEvent: {}
+[16.961220] (-) TimerEvent: {}
+[17.061764] (-) TimerEvent: {}
+[17.162151] (-) TimerEvent: {}
+[17.262485] (-) TimerEvent: {}
+[17.362754] (-) TimerEvent: {}
+[17.463060] (-) TimerEvent: {}
+[17.563424] (-) TimerEvent: {}
+[17.663770] (-) TimerEvent: {}
+[17.764142] (-) TimerEvent: {}
+[17.864537] (-) TimerEvent: {}
+[17.964862] (-) TimerEvent: {}
+[18.065199] (-) TimerEvent: {}
+[18.165571] (-) TimerEvent: {}
+[18.265908] (-) TimerEvent: {}
+[18.366220] (-) TimerEvent: {}
+[18.466543] (-) TimerEvent: {}
+[18.566924] (-) TimerEvent: {}
+[18.667305] (-) TimerEvent: {}
+[18.767635] (-) TimerEvent: {}
+[18.867923] (-) TimerEvent: {}
+[18.968232] (-) TimerEvent: {}
+[19.068628] (-) TimerEvent: {}
+[19.169000] (-) TimerEvent: {}
+[19.269373] (-) TimerEvent: {}
+[19.369753] (-) TimerEvent: {}
+[19.470158] (-) TimerEvent: {}
+[19.570526] (-) TimerEvent: {}
+[19.670815] (-) TimerEvent: {}
+[19.771173] (-) TimerEvent: {}
+[19.772898] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX executable rf2o_laser_odometry_node\x1b[0m\n'}
+[19.871331] (-) TimerEvent: {}
+[19.971730] (-) TimerEvent: {}
+[20.072140] (-) TimerEvent: {}
+[20.172565] (-) TimerEvent: {}
+[20.273047] (-) TimerEvent: {}
+[20.373582] (-) TimerEvent: {}
+[20.474086] (-) TimerEvent: {}
+[20.574542] (-) TimerEvent: {}
+[20.675147] (-) TimerEvent: {}
+[20.775566] (-) TimerEvent: {}
+[20.875994] (-) TimerEvent: {}
+[20.976367] (-) TimerEvent: {}
+[21.076955] (-) TimerEvent: {}
+[21.177368] (-) TimerEvent: {}
+[21.199813] (rf2o_laser_odometry) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX static library librf2o_laser_odometry.a\x1b[0m\n'}
+[21.277513] (-) TimerEvent: {}
+[21.300224] (rf2o_laser_odometry) StdoutLine: {'line': b'[100%] Built target rf2o_laser_odometry_node\n'}
+[21.377661] (-) TimerEvent: {}
+[21.478102] (-) TimerEvent: {}
+[21.562896] (rf2o_laser_odometry) StdoutLine: {'line': b'[100%] Built target rf2o_laser_odometry\n'}
+[21.575828] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[21.576762] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'install'}
+[21.577113] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ashutosh/lidar_ws/build/rf2o_laser_odometry'], 'cwd': '/home/ashutosh/lidar_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PYTHONWARNINGS', 'ignore:::setuptools.installer,ignore:::setuptools.command.install,ignore:::setuptools.command.easy_install'), ('CCACHE_TEMPDIR', '/tmp/ccache'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ashutosh'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/ashutosh/.mujoco/mujoco210/bin'), ('HOME', '/home/ashutosh'), ('OLDPWD', '/home/ashutosh/lidar_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('SYSTEMD_EXEC_PID', '5404'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ashutosh/task_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ashutosh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ashutosh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ashutosh/.local/bin:/home/ashutosh/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ashu-ka-pc:@/tmp/.ICE-unix/2623,unix/ashu-ka-pc:/tmp/.ICE-unix/2623'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6ee0b1d8_6b28_4026_9246_d1fba9b5f223'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MUJOCO_PY_MUJOCO_PATH', '/home/ashutosh/.mujoco/mujoco210'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.OPMCH3'), ('LS_COLORS', ''), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_EXPORT_COMPILE_COMMANDS', 'ON'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ashutosh/lidar_ws/build/rf2o_laser_odometry'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ashutosh/task_ws/install/hii/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ashutosh/task_ws/install/hii:/opt/ros/humble')]), 'shell': False}
+[21.578160] (-) TimerEvent: {}
+[21.585028] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[21.585383] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[21.585702] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node\n'}
+[21.595149] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py\n'}
+[21.604708] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/package_run_dependencies/rf2o_laser_odometry\n'}
+[21.615407] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/parent_prefix_path/rf2o_laser_odometry\n'}
+[21.624520] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.sh\n'}
+[21.633719] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.dsv\n'}
+[21.643055] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.sh\n'}
+[21.652457] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.dsv\n'}
+[21.661670] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.bash\n'}
+[21.671679] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.sh\n'}
+[21.678297] (-) TimerEvent: {}
+[21.681106] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.zsh\n'}
+[21.690343] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.dsv\n'}
+[21.700575] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv\n'}
+[21.710833] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/packages/rf2o_laser_odometry\n'}
+[21.720495] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig.cmake\n'}
+[21.729815] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig-version.cmake\n'}
+[21.740358] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/ashutosh/lidar_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.xml\n'}
+[21.753519] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[21.762741] (rf2o_laser_odometry) JobEnded: {'identifier': 'rf2o_laser_odometry', 'rc': 0}
+[21.763970] (-) EventReactorShutdown: {}

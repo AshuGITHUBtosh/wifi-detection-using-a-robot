@@ -1,0 +1,107 @@
+// ================== PIN DEFINITIONS ==================
+#define ENA 25   // PWM Left Motor
+#define IN1 26
+#define IN2 27
+
+#define ENB 14   // PWM Right Motor
+#define IN3 12
+#define IN4 13
+
+// ================== PWM CONFIG ==================
+#define PWM_FREQ 1000
+#define PWM_RESOLUTION 8   // 8-bit → 0–255
+
+// ================== MOTOR TUNING ==================
+#define MIN_PWM 80          // Minimum PWM to overcome motor dead-zone
+#define MAX_PWM 255
+float MAX_RPM = 90.0;       // Realistic max RPM under load
+#define SPEED_SCALE 0.2   // 60% of max speed
+
+void setup() {
+  Serial.begin(115200);
+
+  pinMode(IN1, OUTPUT);
+  pinMode(IN2, OUTPUT);
+  pinMode(IN3, OUTPUT);
+  pinMode(IN4, OUTPUT);
+
+  // ESP32 new PWM API
+  ledcAttach(ENA, PWM_FREQ, PWM_RESOLUTION);
+  ledcAttach(ENB, PWM_FREQ, PWM_RESOLUTION);
+
+  stopMotors();
+  Serial.println("ESP32 Motor Controller Ready");
+  Serial.println("Send RPM as: left_rpm,right_rpm");
+}
+
+void loop() {
+  if (Serial.available()) {
+    String data = Serial.readStringUntil('\n');
+    data.trim();
+
+    float rpm_left = 0.0, rpm_right = 0.0;
+
+    if (parseRPM(data, rpm_left, rpm_right)) {
+      driveMotor(rpm_left, IN1, IN2, ENA, "LEFT");
+      driveMotor(rpm_right, IN3, IN4, ENB, "RIGHT");
+    }
+  }
+}
+
+// ================== FUNCTIONS ==================
+
+bool parseRPM(String data, float &left, float &right) {
+  int commaIndex = data.indexOf(',');
+  if (commaIndex == -1) return false;
+
+  left  = data.substring(0, commaIndex).toFloat();
+  right = data.substring(commaIndex + 1).toFloat();
+  return true;
+}
+void driveMotor(float rpm, int pin1, int pin2, int pwmPin, const char* label) {
+  int pwm = 0;
+
+  if (rpm != 0) {
+    int scaledMaxPWM = MAX_PWM * SPEED_SCALE;
+    pwm = map(abs(rpm), 0, MAX_RPM, MIN_PWM, scaledMaxPWM);
+    pwm = constrain(pwm, MIN_PWM, MAX_PWM);
+  }
+
+  // 🔁 DIRECTION INVERTED HERE
+  if (rpm > 0) {
+    // Previously forward → now backward
+    digitalWrite(pin1, LOW);
+    digitalWrite(pin2, HIGH);
+  }
+  else if (rpm < 0) {
+    // Previously backward → now forward
+    digitalWrite(pin1, HIGH);
+    digitalWrite(pin2, LOW);
+  }
+  else {
+    digitalWrite(pin1, LOW);
+    digitalWrite(pin2, LOW);
+    pwm = 0;
+  }
+
+  ledcWrite(pwmPin, pwm);
+
+  // Debug
+  Serial.print(label);
+  Serial.print(" | RPM: ");
+  Serial.print(rpm);
+  Serial.print(" | PWM: ");
+  Serial.println(pwm);
+}
+
+
+void stopMotors() {
+  digitalWrite(IN1, LOW);
+  digitalWrite(IN2, LOW);
+  digitalWrite(IN3, LOW);
+  digitalWrite(IN4, LOW);
+
+  ledcWrite(ENA, 0);
+  ledcWrite(ENB, 0);
+}
+

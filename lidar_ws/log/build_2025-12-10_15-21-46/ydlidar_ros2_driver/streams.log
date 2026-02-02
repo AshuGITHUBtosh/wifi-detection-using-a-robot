@@ -1,0 +1,78 @@
+[0.023s] Invoking command in '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/home/ashutosh/task_ws/install/hii:/opt/ros/humble /usr/bin/cmake /home/ashutosh/lidar_ws/src/ydlidar_ros2_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ashutosh/lidar_ws/install/ydlidar_ros2_driver
+[0.033s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.185s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.191s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.219s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.221s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.227s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.236s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.246s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.273s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.274s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.290s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.334s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.358s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.373s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[0.384s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.465s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.470s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.470s] -- Configured cppcheck include dirs: /home/ashutosh/lidar_ws/src/ydlidar_ros2_driver/src
+[0.470s] -- Configured cppcheck exclude dirs and/or files: 
+[0.474s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.475s] -- Configured cpplint exclude dirs and/or files: 
+[0.475s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.476s] -- Added test 'lint_cmake' to check CMake code style
+[0.477s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.481s] -- Added test 'uncrustify' to check C / C++ code style
+[0.481s] -- Configured uncrustify additional arguments: 
+[0.482s] -- Added test 'xmllint' to check XML markup files
+[0.483s] -- Configuring done
+[0.497s] -- Generating done
+[0.504s] -- Build files have been written to: /home/ashutosh/lidar_ws/build/ydlidar_ros2_driver
+[0.512s] Invoked command in '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/home/ashutosh/task_ws/install/hii:/opt/ros/humble /usr/bin/cmake /home/ashutosh/lidar_ws/src/ydlidar_ros2_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ashutosh/lidar_ws/install/ydlidar_ros2_driver
+[0.513s] Invoking command in '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/home/ashutosh/task_ws/install/hii:/opt/ros/humble /usr/bin/cmake --build /home/ashutosh/lidar_ws/build/ydlidar_ros2_driver -- -j16 -l16
+[0.556s] [35m[1mConsolidate compiler generated dependencies of target ydlidar_ros2_driver_client[0m
+[0.557s] [35m[1mConsolidate compiler generated dependencies of target ydlidar_ros2_driver_node[0m
+[0.573s] [ 50%] Built target ydlidar_ros2_driver_client
+[0.574s] [100%] Built target ydlidar_ros2_driver_node
+[0.586s] Invoked command in '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/home/ashutosh/task_ws/install/hii:/opt/ros/humble /usr/bin/cmake --build /home/ashutosh/lidar_ws/build/ydlidar_ros2_driver -- -j16 -l16
+[0.587s] Invoking command in '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/home/ashutosh/task_ws/install/hii:/opt/ros/humble /usr/bin/cmake --install /home/ashutosh/lidar_ws/build/ydlidar_ros2_driver
+[0.594s] -- Install configuration: ""
+[0.594s] -- Execute custom install script
+[0.594s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node
+[0.595s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client
+[0.595s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/.vscode/c_cpp_properties.json
+[0.595s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/.vscode/settings.json
+[0.595s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/slam_with_lidar.launch.py
+[0.595s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py
+[0.595s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G1.yaml
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G2.yaml
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G6.yaml
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS2.yaml
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TEA.yaml
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TG.yaml
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TminiPro.yaml
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X2.yaml
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4-Pro.yaml
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4.yaml
+[0.596s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml
+[0.597s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh
+[0.597s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz
+[0.597s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver
+[0.597s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver
+[0.597s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh
+[0.597s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv
+[0.597s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh
+[0.598s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv
+[0.598s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash
+[0.598s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh
+[0.598s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh
+[0.598s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv
+[0.598s] -- Symlinking: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv
+[0.608s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver
+[0.608s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake
+[0.608s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake
+[0.608s] -- Up-to-date symlink: /home/ashutosh/lidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml
+[0.610s] Invoked command in '/home/ashutosh/lidar_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/home/ashutosh/task_ws/install/hii:/opt/ros/humble /usr/bin/cmake --install /home/ashutosh/lidar_ws/build/ydlidar_ros2_driver
